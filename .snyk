@@ -1,0 +1,82 @@
+# Snyk (https://snyk.io) policy file, patches or ignores known vulnerabilities.
+version: v1.25.1
+ignore: {}
+# patches apply the minimum changes required to fix a vulnerability
+patch:
+  SNYK-JS-LODASH-567746:
+    - '@openzeppelin/test-environment > ganache-core > ethereumjs-block > async > lodash':
+        patched: '2024-02-03T03:45:31.049Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          @openzeppelin/test-environment > ganache-core > ethereumjs-block >
+          async > lodash
+    - '@openzeppelin/test-environment > ganache-core > web3-provider-engine > ethereumjs-block > async > lodash':
+        patched: '2024-02-03T03:45:31.049Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          @openzeppelin/test-environment > ganache-core > web3-provider-engine >
+          ethereumjs-block > async > lodash
+    - '@openzeppelin/test-environment > ganache-core > web3-provider-engine > eth-json-rpc-infura > json-rpc-engine > babel-preset-env > babel-plugin-transform-es2015-block-scoping > lodash':
+        patched: '2024-02-03T03:45:31.049Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          @openzeppelin/test-environment > ganache-core > web3-provider-engine >
+          eth-json-rpc-infura > json-rpc-engine > babel-preset-env >
+          babel-plugin-transform-es2015-block-scoping > lodash
+    - '@openzeppelin/test-environment > ganache-core > web3-provider-engine > eth-json-rpc-infura > json-rpc-engine > babelify > babel-core > lodash':
+        patched: '2024-02-03T03:45:31.049Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          @openzeppelin/test-environment > ganache-core > web3-provider-engine >
+          eth-json-rpc-infura > json-rpc-engine > babelify > babel-core > lodash
+    - '@openzeppelin/test-environment > ganache-core > web3-provider-engine > eth-json-rpc-infura > json-rpc-engine > babel-preset-env > babel-plugin-transform-es2015-block-scoping > babel-types > lodash':
+        patched: '2024-02-03T03:45:31.049Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          @openzeppelin/test-environment > ganache-core > web3-provider-engine >
+          eth-json-rpc-infura > json-rpc-engine > babel-preset-env >
+          babel-plugin-transform-es2015-block-scoping > babel-types > lodash
+    - '@openzeppelin/test-environment > ganache-core > web3-provider-engine > eth-json-rpc-infura > json-rpc-engine > babel-preset-env > babel-plugin-transform-es2015-block-scoping > babel-traverse > lodash':
+        patched: '2024-02-03T03:45:31.049Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          @openzeppelin/test-environment > ganache-core > web3-provider-engine >
+          eth-json-rpc-infura > json-rpc-engine > babel-preset-env >
+          babel-plugin-transform-es2015-block-scoping > babel-traverse > lodash
+    - '@openzeppelin/test-environment > ganache-core > web3-provider-engine > eth-json-rpc-infura > json-rpc-engine > babel-preset-env > babel-plugin-transform-es2015-block-scoping > babel-template > lodash':
+        patched: '2024-02-03T03:45:31.049Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          @openzeppelin/test-environment > ganache-core > web3-provider-engine >
+          eth-json-rpc-infura > json-rpc-engine > babel-preset-env >
+          babel-plugin-transform-es2015-block-scoping > babel-template > lodash
+    - '@openzeppelin/test-environment > ganache-core > web3-provider-engine > eth-json-rpc-infura > json-rpc-engine > babel-preset-env > babel-plugin-transform-es2015-classes > babel-helper-define-map > lodash':
+        patched: '2024-02-03T03:45:31.049Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          @openzeppelin/test-environment > ganache-core > web3-provider-engine >
+          eth-json-rpc-infura > json-rpc-engine > babel-preset-env >
+          babel-plugin-transform-es2015-classes > babel-helper-define-map >
+          lodash
+    - '@openzeppelin/test-environment > ganache-core > web3-provider-engine > eth-json-rpc-infura > json-rpc-engine > babel-preset-env > babel-plugin-transform-es2015-sticky-regex > babel-helper-regex > lodash':
+        patched: '2024-02-03T03:45:31.049Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          @openzeppelin/test-environment > ganache-core > web3-provider-engine >
+          eth-json-rpc-infura > json-rpc-engine > babel-preset-env >
+          babel-plugin-transform-es2015-sticky-regex > babel-helper-regex >
+          lodash
+    - '@openzeppelin/test-environment > ganache-core > web3-provider-engine > eth-json-rpc-infura > json-rpc-engine > babelify > babel-core > babel-generator > lodash':
+        patched: '2024-02-03T03:45:31.049Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          @openzeppelin/test-environment > ganache-core > web3-provider-engine >
+          eth-json-rpc-infura > json-rpc-engine > babelify > babel-core >
+          babel-generator > lodash
+    - '@openzeppelin/test-environment > ganache-core > web3-provider-engine > eth-json-rpc-infura > json-rpc-engine > babelify > babel-core > babel-register > lodash':
+        patched: '2024-02-03T03:45:31.049Z'
+        id: SNYK-JS-LODASH-567746
+        path: >-
+          @openzeppelin/test-environment > ganache-core > web3-provider-engine >
+          eth-json-rpc-infura > json-rpc-engine > babelify > babel-core >
+          babel-register > lodash
